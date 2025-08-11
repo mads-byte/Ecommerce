@@ -5,15 +5,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="style.css" rel="stylesheet">
-    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/3cc749efd0.js" crossorigin="anonymous"></script>
+
+    <title>West Travel</title>
 </head>
 
 <body>
-    <img class="hero-image" src="suitcase-hero.jpg">
+    <section class="promo-header">Limited Time Offer: 30% off all Accessories </section>
+    <nav>
+        <div class="nav-logo"><img src="wtLogo.jpeg">
+            <div class="logo-title">West Travel</div>
+        </div>
+        <ul id="menu-items">
+            <li>New</li>
+            <li>Carry-On</li>
+            <li>Specialty</li>
+            <li>Accessories</li>
+            <li>Contact Us</li>
+        </ul>
+        <div class="menu-icon"><i class="fa-solid fa-bars" onclick="toggleMobileMenu()"></i></div>
+    </nav>
+    <img class="hero-image" src="wtHero.jpg">
     <div id="productList">
     </div>
     <script>
-        fetch("products.json")
+        /*fetch("products.json")
             .then(response => response.json())
             .then(products => products.forEach(product => {
                 const productList = document.getElementById("productList");
@@ -21,8 +42,17 @@
                 productItem.innerHTML = `<h3>Name:${product.name}</h3><h3>Age:${product.age}</h3><img src=${product.image}>`;
                 productList.appendChild(productItem)
             }))
-            .catch(error => console.error(error))
-
+            .catch(error => console.error(error))*/
+        const menuItems = document.getElementById("menu-items");
+        menuItems.style.maxHeight = "0px";
+        function toggleMobileMenu() {
+            if (menuItems.style.maxHeight == "0px") {
+                menuItems.style.maxHeight = "600px";
+            }
+            else {
+                menuItems.style.maxHeight = "0px";
+            }
+        }
     </script>
 </body>
 
