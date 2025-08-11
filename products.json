@@ -1,20 +1,51 @@
 [
     {
-        "name": "Bob",
-        "age": 30,
-        "isEmployed": true,
-        "image": "https://st2.depositphotos.com/2931363/6569/i/450/depositphotos_65699901-stock-photo-black-man-keeping-arms-crossed.jpg"
+        "name": "Voyage Carry-On",
+        "price": 450,
+        "pastPrice": 600,
+        "image": "suitcase1.avif",
+        "hoverImage": "suitcase1b.avif"
     },
     {
-        "name": "Beth",
-        "age": 26,
-        "isEmployed": false,
-        "image": "https://media.gettyimages.com/id/1394347360/photo/confident-young-black-businesswoman-standing-at-a-window-in-an-office-alone.jpg?s=612x612&w=gi&k=20&c=-O1GEVpDysApieQeuefEQbnmPQLyXyTJkjIdXbexnAA="
+        "name": "Autumn Pro Carry-On",
+        "price": 210,
+        "pastPrice": 280,
+        "image": "suitcase2.avif",
+        "hoverImage": "suitcase2b.avif"
     },
     {
-        "name": "Gina",
-        "age": 42,
-        "isEmployed": true,
-        "image": "https://media.istockphoto.com/id/1389348844/photo/studio-shot-of-a-beautiful-young-woman-smiling-while-standing-against-a-grey-background.jpg?s=612x612&w=0&k=20&c=anRTfD_CkOxRdyFtvsiPopOluzKbhBNEQdh4okZImQc="
+        "name": "Pack Pro Luxe",
+        "price": 525,
+        "pastPrice": 700,
+        "image": "suitcase3.avif",
+        "hoverImage": "suitcase3b.avif"
+    },
+    {
+        "name": "Eon Traveler Carry-On",
+        "price": 277,
+        "pastPrice": 370,
+        "image": "suitcase4.avif",
+        "hoverImage": "suitcase4b.avif"
+    },
+    {
+        "name": "Infinity Pack Deluxe",
+        "price": 510,
+        "pastPrice": 680,
+        "image": "suitcase5.avif",
+        "hoverImage": "suitcase5b.avif"
+    },
+    {
+        "name": "Autumn Classic Deluxe",
+        "price": 270,
+        "pastPrice": 360,
+        "image": "suitcase6.avif",
+        "hoverImage": "suitcase6b.avif"
+    },
+    {
+        "name": "Evergreen Kit",
+        "price": 42,
+        "pastPrice": 60,
+        "image": "accessory1.webp",
+        "hoverImage": "accessory1b.webp"
     }
 ]
