@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <img class="hero-image" src="suitcase-hero.jpg">
+    <div id="productList">
+    </div>
+    <script>
+        fetch("products.json")
+            .then(response => response.json())
+            .then(products => products.forEach(product => {
+                const productList = document.getElementById("productList");
+                const productItem = document.createElement("div");
+                productItem.innerHTML = `<h3>Name:${product.name}</h3><h3>Age:${product.age}</h3><img src=${product.image}>`;
+                productList.appendChild(productItem)
+            }))
+            .catch(error => console.error(error))
+
+    </script>
+</body>
+
+</html>
