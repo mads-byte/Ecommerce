@@ -98,3 +98,9 @@ li {
         padding: 10px;
     }
 }
+
+@media screen and (max-width:430px) {
+    .logo-title {
+        font-size: 5vw;
+    }
+}
