@@ -5,7 +5,6 @@
 
 html,
 body {
-    max-width: 2000px;
     width: 100%;
     height: 100%;
 }
@@ -42,7 +41,7 @@ nav {
 
 .logo-title {
     align-items: center;
-    font-size: 30px;
+    font-size: 50px;
 }
 
 ul {
@@ -85,7 +84,7 @@ li:hover {
 }
 
 .featuredImg {
-    min-width: 340px;
+    min-width: 330px;
     width: 30%;
 }
 
@@ -100,22 +99,71 @@ li:hover {
     text-align: center;
     margin-top: 5vh;
     margin-bottom: 5vh;
+    color: rgb(74, 49, 20);
+}
+
+.for-you--section {
+    margin-top: 10vh;
+    width: 100vw;
+    display: flex;
+}
+
+.for-you--image {
+    width: 55%;
+}
+
+.for-you--image img {
+    width: 100%;
+}
+
+.for-you--description {
+    font-family: "DM Serif Text", serif;
+    font-size: 2.5vw;
+    color: rgb(74, 49, 20);
+    text-align: center;
+    align-content: center;
+    width: 45%;
+    background-color: rgba(255, 228, 196, 0.62);
+}
+
+.start-shopping {
+    border-style: hidden;
+    -webkit-tap-highlight-color: transparent;
+    padding: 30px;
+    width: 50%;
+    background-color: rgb(74, 49, 20);
+    color: white;
+    font-family: "DM Serif Text", serif;
+    font-size: 4vh;
+    display: block;
+    margin: auto;
+    margin-top: 5vh;
+    transition: all 0.3s;
+}
+
+.start-shopping:hover {
+    cursor: pointer;
+    background-color: rgb(112, 67, 15);
+    border-radius: 20px;
 }
 
 footer {
     display: flex;
 }
 
-
 @media screen and (max-width:800px) {
     .promo-header {
         font-size: 14px;
     }
 
+    .nav-logo {
+        height: 100px;
+    }
+
     nav ul {
         font-size: 20px;
         position: absolute;
-        top: 200px;
+        top: 150px;
         left: 0;
         right: 0;
         text-align: center;
@@ -136,6 +184,11 @@ footer {
         padding: 10px;
     }
 
+    .logo-title {
+        align-items: center;
+        font-size: 24px;
+    }
+
     #featuredList {
         flex-direction: column;
     }
@@ -148,19 +201,25 @@ footer {
         font-size: 4vw;
     }
 
-}
-
-@media screen and (max-width:430px) {
-    .nav-logo {
-        height: 100px;
+    .for-you--section {
+        flex-direction: column;
     }
 
-    .logo-title {
+    .for-you--image {
+        width: 100%;
+    }
+
+
+    .for-you--description {
+        width: 80%;
+        font-size: 4vw;
+        background-color: transparent;
+        margin: auto;
+        margin-top: 3vh;
+    }
+
+    .start-shopping {
         font-size: 5vw;
+        padding: 10px;
     }
-
-    nav ul {
-        top: 150px;
-    }
-
 }
