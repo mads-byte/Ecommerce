@@ -6,6 +6,7 @@
 html {
     width: 100vw;
     height: 100vh;
+    max-width: 2500px;
     overflow-x: hidden;
     max-width: 2500px;
 }
@@ -30,7 +31,11 @@ nav {
     align-items: center;
     justify-content: space-between;
     font-family: "DM Serif Text", serif;
-    z-index: 5;
+}
+
+li {
+    z-index: 99;
+    /*Prevent video from overlapping my mobile menu*/
 }
 
 .nav-logo {
@@ -76,6 +81,8 @@ ul a,
 ul a:active,
 ul a:hover,
 ul a:visited {
+    z-index: 99;
+    /*Prevent video from overlapping my mobile menu*/
     color: black;
     text-decoration: none;
 }
@@ -89,6 +96,8 @@ ul a:visited {
 
 video {
     width: 100%;
+    z-index: 5;
+    /*Prevent video from overlapping my mobile menu*/
 }
 
 .videoHeader {

@@ -28,13 +28,17 @@
         </ul>
         <div class="menu-icon"><i class="fa-solid fa-bars" onclick="toggleMobileMenu()"></i></div>
     </nav>
+    <div class="header">
+        <h1>Contact Us</h1>
+    </div>
     <form>
         <label for="user-name">Name</label>
-        <input id="user-name" name="user-name" type="text" maxlength="30" required>
+        <input id="user-name" pattern="[a-zA-Z]*" name="user-name" type="text" maxlength="30" placeholder='"John Doe"'
+            required>
         <label for="user-email">Email</label>
-        <input name="user-email" type="email" required>
+        <input name="user-email" type="email" placeholder='"John.Doe@gmail.com"' required>
         <label for="user-message">Message</label>
-        <textarea id="user-message" required></textarea>
+        <textarea id="user-message" placeholder="Insert Message Here" required></textarea>
         <input id="submit" type="submit"></input>
     </form>
     <footer>
