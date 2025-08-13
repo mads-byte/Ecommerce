@@ -30,6 +30,7 @@ nav {
     align-items: center;
     justify-content: space-between;
     font-family: "DM Serif Text", serif;
+    z-index: 5;
 }
 
 .nav-logo {
@@ -181,8 +182,13 @@ footer a:hover {
 
 @media all and (max-width: 800px) {
     html {
-        width: 101vw;
+        width: 100.5vw;
     }
+
+    ::-webkit-scrollbar {
+        display: none;
+    }
+
 
     .promo-header {
         font-size: 14px;

@@ -29,10 +29,13 @@
         <div class="menu-icon"><i class="fa-solid fa-bars" onclick="toggleMobileMenu()"></i></div>
     </nav>
     <form>
-        <input name="user-name" type="text">
-        <input name="user-email" type="email">
-        <textarea></textarea>
-        <input type="submit"></input>
+        <label for="user-name">Name</label>
+        <input id="user-name" name="user-name" type="text" maxlength="30" required>
+        <label for="user-email">Email</label>
+        <input name="user-email" type="email" required>
+        <label for="user-message">Message</label>
+        <textarea id="user-message" required></textarea>
+        <input id="submit" type="submit"></input>
     </form>
     <footer>
         <div class="copyright">&copy; 2025 West Travel Inc. All rights reserved</div>
