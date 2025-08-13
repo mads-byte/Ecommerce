@@ -5,7 +5,8 @@
         "pastPrice": 600,
         "alt": "Voyage Carry-On",
         "image": "suitcase1.avif",
-        "hoverImage": "suitcase1b.avif"
+        "hoverImage": "suitcase1b.avif",
+        "description": "Navy blue hard shell carry-on"
     },
     {
         "name": "Autumn Pro Carry-On",
@@ -13,7 +14,8 @@
         "pastPrice": 280,
         "alt": "Autumn Pro Carry-On",
         "image": "suitcase2.avif",
-        "hoverImage": "suitcase2b.avif"
+        "hoverImage": "suitcase2b.avif",
+        "description": "Soft herringbone carry-on"
     },
     {
         "name": "Pack Pro Luxe",
@@ -21,7 +23,8 @@
         "pastPrice": 700,
         "alt": "Pack Pro Luxe",
         "image": "suitcase3.avif",
-        "hoverImage": "suitcase3b.avif"
+        "hoverImage": "suitcase3b.avif",
+        "description": "Dark brown hard shell carry-on"
     },
     {
         "name": "Eon Traveler Carry-On",
@@ -29,7 +32,8 @@
         "pastPrice": 370,
         "alt": "Eon Traveler Carry-On",
         "image": "suitcase4.avif",
-        "hoverImage": "suitcase4b.avif"
+        "hoverImage": "suitcase4b.avif",
+        "description": "Sleek but sturdy, gray, hard shell carry on"
     },
     {
         "name": "Infinity Pack Deluxe",
@@ -37,7 +41,8 @@
         "pastPrice": 680,
         "alt": "Infinity Pack Deluxe",
         "image": "suitcase5.avif",
-        "hoverImage": "suitcase5b.avif"
+        "hoverImage": "suitcase5b.avif",
+        "description": "Shiny, jet-black, hard shell"
     },
     {
         "name": "Autumn Classic Deluxe",
@@ -45,7 +50,8 @@
         "pastPrice": 360,
         "alt": "Autumn Classic Deluxe",
         "image": "suitcase6.avif",
-        "hoverImage": "suitcase6b.avif"
+        "hoverImage": "suitcase6b.avif",
+        "description": "Autumn cotton-wool blend checked bag"
     },
     {
         "name": "Voyage II Kit",
@@ -53,7 +59,8 @@
         "pastPrice": 60,
         "alt": "Voyage 2 Kit",
         "image": "accessory2.avif",
-        "hoverImage": "accessory2b.avif"
+        "hoverImage": "accessory2b.avif",
+        "description": "Small navy blue travel pouch"
     },
     {
         "name": "Voyage II Weekend",
@@ -61,7 +68,8 @@
         "pastPrice": 220,
         "alt": "Voyage 2 Weekend",
         "image": "accessory3.avif",
-        "hoverImage": "accessory3b.avif"
+        "hoverImage": "accessory3b.avif",
+        "description": "Soft, navy blue, high capacity duffle"
     },
     {
         "name": "The Commuter",
@@ -69,7 +77,8 @@
         "pastPrice": 320,
         "alt": "The Commuter",
         "image": "accessory4.avif",
-        "hoverImage": "accessory4b.avif"
+        "hoverImage": "accessory4b.avif",
+        "description": "Compact backpack for short journeys"
     },
     {
         "name": "Autumn Pro Tote",
@@ -77,15 +86,17 @@
         "pastPrice": 300,
         "alt": "Autumn Pro Tote",
         "image": "accessory5.avif",
-        "hoverImage": "accessory5b.avif"
+        "hoverImage": "accessory5b.avif",
+        "description": "Autumn herringbone wool tote"
     },
     {
-        "name": "Deluxe Duffel",
+        "name": "Deluxe Duffle",
         "price": 210,
         "pastPrice": 300,
-        "alt": "Deluxe Duffel",
+        "alt": "Deluxe Duffle",
         "image": "accessory6.avif",
-        "hoverImage": "accessory6b.avif"
+        "hoverImage": "accessory6b.avif",
+        "description": "Structured high capacity duffle"
     },
     {
         "name": "Pro Traveler",
@@ -93,6 +104,7 @@
         "pastPrice": 220,
         "alt": "Pro Traveler",
         "image": "accessory7.avif",
-        "hoverImage": "accessory7b.avif"
+        "hoverImage": "accessory7b.avif",
+        "description": "Brown backpack with intuitive compartments"
     }
 ]
