@@ -95,6 +95,7 @@ form {
 }
 
 input {
+    min-height: fit-content;
     height: 5vh;
     width: 100%;
     display: block;
