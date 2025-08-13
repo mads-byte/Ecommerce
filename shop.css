@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+    max-width: 2500px;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.promo-header {
+    font-size: 20px;
+    height: 40px;
+    background-color: black;
+    color: white;
+    padding-top: 15px;
+    text-align: center;
+    position: relative;
+    font-family: "DM Serif Text", serif;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "DM Serif Text", serif;
+}
+
+.nav-logo {
+    height: 150px;
+    padding-left: 30px;
+    align-items: center;
+    display: flex;
+
+}
+
+.nav-logo img {
+    height: 100%;
+}
+
+.logo-title {
+    align-items: center;
+    font-size: 50px;
+}
+
+ul {
+    font-size: 28px;
+    display: flex;
+    list-style-type: none;
+    margin-right: 20px;
+    gap: 40px;
+    align-items: center;
+}
+
+
+li {
+    font-family: "DM Serif Text", serif;
+    border-bottom-style: hidden;
+    border-color: black;
+}
+
+li:hover {
+    border-bottom-style: solid;
+    cursor: pointer;
+}
+
+a,
+ul a,
+ul a:active,
+ul a:hover,
+ul a:visited {
+    color: black;
+    text-decoration: none;
+}
+
+.menu-icon {
+    font-size: 30px;
+    width: 50px;
+    text-align: center;
+    display: none;
+}
+
+video {
+    width: 100%;
+}
+
+.videoHeader {
+    font-family: "DM Serif Text", serif;
+    width: 60%;
+    padding-left: 5vw;
+    padding-right: 5vw;
+    margin: auto;
+    text-align: center;
+    color: rgb(74, 49, 20);
+    background-color: rgba(255, 255, 255, 0.653);
+    position: relative;
+    top: -30vh;
+    font-size: 4rem;
+    z-index: 2;
+}
+
+main {
+    margin-bottom: 10vh;
+}
+
+#productSection {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.productBox {
+    width: 30%;
+    min-width: 300px;
+}
+
+.productBox img {
+    width: 100%;
+}
+
+.price,
+.productName {
+    color: rgb(74, 49, 20);
+    font-family: "DM Serif Text", serif;
+    font-size: 1.8rem;
+}
+
+.pastPrice {
+    color: rgb(176, 72, 60);
+    font-family: "DM Serif Text", serif;
+    font-size: 1.5rem;
+}
+
+
+div img:hover {
+    opacity: 0%;
+    transition: 0.5s;
+}
+
+footer {
+    height: 5vh;
+    background-color: rgb(74, 49, 20);
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: center;
+}
+
+footer a,
+footer a:active,
+footer a:visited {
+    color: white;
+}
+
+footer a:hover {
+    color: rgb(184, 148, 103);
+}
+
+.copyright {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.fa-brands {
+    font-size: 18px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+
+@media all and (max-width: 800px) {
+    html {
+        width: 101vw;
+    }
+
+    .promo-header {
+        font-size: 14px;
+    }
+
+    .nav-logo {
+        height: 100px;
+    }
+
+    nav ul {
+        font-size: 20px;
+        position: absolute;
+        width: 101vw;
+        top: 150px;
+        left: 0;
+        right: 0;
+        text-align: center;
+        flex-direction: column;
+        background-color: bisque;
+        margin-right: 0;
+        overflow: hidden;
+        transition: all 1s;
+        gap: 0;
+    }
+
+    .menu-icon {
+        display: block;
+        margin-right: 15px;
+    }
+
+    li {
+        padding: 10px;
+    }
+
+    .logo-title {
+        align-items: center;
+        font-size: 24px;
+    }
+
+    .productBox {
+        width: 80%;
+        font-size: 3rem;
+    }
+
+    .videoHeader {
+        width: 80%;
+        position: relative;
+        top: 0;
+        margin-top: 5vh;
+        margin-bottom: 10vh;
+        font-size: 2.5rem;
+        z-index: 2;
+    }
+
+}
