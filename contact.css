@@ -103,7 +103,14 @@ form {
     margin: auto;
     margin-top: 10vh;
     padding-bottom: 11.5vh;
+    font-family: "DM Serif Text", serif;
 }
+
+#name-warning,
+#email-warning {
+    color: rgb(183, 25, 25);
+}
+
 
 input {
     min-height: fit-content;
@@ -111,6 +118,7 @@ input {
     width: 100%;
     display: block;
     font-size: 3vw;
+    font-family: "DM Serif Text", serif;
 }
 
 textarea {
@@ -118,6 +126,7 @@ textarea {
     width: 100%;
     font-size: 2vw;
     height: 30vh;
+    font-family: "DM Serif Text", serif;
 }
 
 label {
