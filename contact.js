@@ -8,47 +8,69 @@ function toggleMobileMenu() {
         menuItems.style.maxHeight = "0px";
     }
 }
-const nameInput = document.getElementById("user-name");
-const emailInput = document.getElementById("user-email"); //initialize email input as a variable
-const nameWarning = document.getElementById("name-warning");
-const emailWarning = document.getElementById("email-warning");
-const submit = document.getElementById("submit"); //initialize email input as email variable variable
-const message = document.getElementById("user-message"); //initialize message input as message variable
 const form = document.getElementById("contact-form");
-const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/; //stores the pattern valid emails must follow
-const namePattern = /^[a-zA-Z]{2,}$/;
+const nameInput = document.getElementById("user-name");
+const nameWarning = document.getElementById("name-warning");
+const emailInput = document.getElementById("user-email");
+const emailWarning = document.getElementById("email-warning");
+const message = document.getElementById("user-message");
+const messageWarning = document.getElementById("message-warning");
+const dropdown = document.getElementById("purpose");
+const submit = document.getElementById("submit");
+const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/; //stores the pattern that valid emails must follow
+const namePattern = /^[a-zA-Z]{2,}$/; //stores the pattern that valid names must follow
 
-function validateEmail() {
-    if (!emailPattern.test(emailInput.value) || !emailInput.value) {
-        emailWarning.textContent = "(Please enter a valid email)";
-        return false
-    }
-    else {
-        emailWarning.textContent = "";
-        return true
-    }
-};
 
-function validateName() {
-    if (!namePattern.test(nameInput.value) || !nameInput.value) {
-        nameWarning.textContent = "(Please enter a valid name)";
-        return false
+const validator = { // an object storing all contact form validation related funtionality
+    validateEmail: function () {
+        if (!emailPattern.test(emailInput.value) || !emailInput.value) { //tests
+            emailWarning.textContent = "(Please enter a valid email)";
+            return false
+        }
+        else {
+            emailWarning.textContent = "";
+            return true
+        }
+    },
+    validateName: function () {
+        if (!namePattern.test(nameInput.value) || !nameInput.value) {
+            nameWarning.textContent = "(Please enter a valid name)";
+            return false
+        }
+        else {
+            nameWarning.textContent = "";
+            return true
+        }
+    },
+    messageRequired: function () {
+        let selected = dropdown.options[dropdown.selectedIndex].value;
+        let needsMessage = false;
+        if (selected === "other") {
+            needsMessage = true
+            if (!message.value) {
+                messageWarning.textContent = "(Please specify reason for contact)"
+            }
+            return true
+        }
+        else {
+            messageWarning.textContent = ""
+            return false
+        }
     }
-    else {
-        nameWarning.textContent = "";
-        return true
-    }
-};
+}
 
-emailInput.addEventListener("input", () => {
-    console.log(emailPattern.test(emailInput.value))
-});
-//nameInput.addEventListener("input")
+
+
+
 
 form.addEventListener("submit", (e) => {
-    validateEmail(); //runs email validation
-    validateName(); //runs email validation
-    if (!validateEmail() || !validateName()) { //check if either the name or email are invalid
-        e.preventDefault(); //prevent form submission
+    let isEmail = validator.validateEmail(); //runs email validation
+    let isName = validator.validateName(); //runs email validation
+    let needsMessage = validator.messageRequired();
+    if (!isEmail || !isName) { //check if either the name or email are invalid
+        e.preventDefault(); //prevents form submission if any fields are invalid
+    }
+    else if (needsMessage && !message.value) {
+        e.preventDefault();
     }
 });

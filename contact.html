@@ -36,8 +36,20 @@
         <input id="user-name" name="user-name" type="text" maxlength="30" placeholder='"John Doe"' autocomplete="off">
         <label for="user-email">Email <span id="email-warning"></span></label>
         <input id="user-email" name="user-email" type="text" placeholder='"John.Doe@gmail.com"' autocomplete="off">
-        <label for="user-message">Message</label>
+
+        <label for="purpose">Reason for Message</label>
+
+        <select name="purpose" id="purpose">
+            <option value="item-repair-request">Item Repair Request</option>
+            <option value="return">Returns</option>
+            <option value="issue-with-delivery">Issue With Delivery</option>
+            <option value="other">Other (please specify)</option>
+        </select>
+
+        <label for="user-message">Message <span id="message-warning"></span></label>
         <textarea id="user-message" placeholder="Insert Message Here"></textarea>
+        <input type="checkbox" id="agreement" name="agreement" value="yes">
+        <label for="myCheckbox">I agree to receive messages from West Travel Inc.</label>
         <input id="submit" type="submit"></input>
     </form>
     <footer>

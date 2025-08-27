@@ -135,6 +135,10 @@ label {
     color: rgb(74, 49, 20);
 }
 
+#agreement {
+    height: 3vh;
+}
+
 #submit {
     color: white;
     background-color: rgb(74, 49, 20);
