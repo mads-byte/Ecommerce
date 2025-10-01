@@ -93,7 +93,7 @@ ul a:visited {
     margin: auto;
     text-align: center;
     margin-top: 10vh;
-    font-size: 4vw;
+    font-size: 3vw;
     color: rgb(74, 49, 20);
 }
 
@@ -111,13 +111,30 @@ form {
     color: rgb(183, 25, 25);
 }
 
+#purpose label {
+    display: block;
+    margin-top: 200px;
+}
 
 input {
     min-height: fit-content;
     height: 5vh;
     width: 100%;
     display: block;
-    font-size: 3vw;
+    font-size: 2vw;
+    border: transparent;
+    border-bottom: 2px solid rgb(74, 49, 20);
+    font-family: "DM Serif Text", serif;
+}
+
+input:focus {
+    outline: none;
+    background-color: rgb(224, 233, 253);
+}
+
+#purpose {
+    font-size: 1.8vw;
+    color: rgb(74, 49, 20);
     font-family: "DM Serif Text", serif;
 }
 
@@ -144,7 +161,16 @@ label {
 
 #agreement {
     height: 3vh;
+    margin-bottom: 20px;
 }
+
+#agreement-label {
+    font-size: 1.8vw;
+    display: block;
+    text-align: center;
+
+}
+
 
 #submit {
     color: white;
@@ -241,6 +267,10 @@ footer a:hover {
     input,
     textarea {
         font-size: 5vw;
+    }
+
+    #purpose {
+        font-size: 3vw;
     }
 
     footer {
