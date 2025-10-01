@@ -135,6 +135,13 @@ label {
     color: rgb(74, 49, 20);
 }
 
+#message-label {
+    width: 100%;
+    display: block;
+    margin-top: 30px;
+    text-align: center;
+}
+
 #agreement {
     height: 3vh;
 }

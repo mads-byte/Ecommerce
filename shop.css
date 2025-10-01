@@ -240,6 +240,7 @@ footer a:hover {
     .productBox {
         width: 80%;
         font-size: 3rem;
+        text-align: center;
     }
 
     .videoHeader {

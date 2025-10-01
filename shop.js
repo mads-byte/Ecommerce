@@ -10,7 +10,14 @@ fetch("./products.json")
             console.log(data[i]);
             let product = data[i];
             let productArea = document.createElement("div");
-            productArea.innerHTML = `<div style="background-image: url(${product.hoverImage}); background-size: contain;"><img alt=${product.alt} src=${product.image}></div><div class="productName">${product.name}</div><div class="price">$${product.price} <del class="pastPrice">$${product.pastPrice}</del></div><div class="productDescription">${product.description}</div>`;
+            productArea.innerHTML = `<div style="background-image: url(assets/${product.hoverImage}); background-size: contain;">
+                                        <img alt=${product.alt} src=assets/${product.image}>
+                                    </div>
+                                    <div class="productName">${product.name}</div>
+                                    <div class="price">$${product.price} 
+                                        <del class="pastPrice">$${product.pastPrice}</del>
+                                    </div>
+                                    <div class="productDescription">${product.description}</div>`;
             productArea.classList.add("productBox");
             productSection.appendChild(productArea);
             i += 1;

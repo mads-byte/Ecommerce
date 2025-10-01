@@ -11,7 +11,7 @@ fetch("./products.json")
             let item = data[i];
             let featuredItem = document.createElement("div");
             featuredItem.classList.add("featuredImg");
-            featuredItem.innerHTML = `<img alt="a featured suitcase of the season" src=${item.image}>`;
+            featuredItem.innerHTML = `<img alt="a featured suitcase of the season" src=assets/${item.image}>`;
             featuredList.appendChild(featuredItem);
             i += 1;
         }
